@@ -1,0 +1,5 @@
+
+reflex[db]==0.9.5.post2
+buridan-create
+requests
+openai
